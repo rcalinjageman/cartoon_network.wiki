@@ -1,7 +1,13 @@
 Cartoon Network is a very simple simulator for exploring neural circuits.  We know lots about the cellular/molecular properties of neurons.  And we also know lots about the gross anatomy of the brain, it's systematic organization, etc.  But connecting how these levels are connected remains mysterious.  Obviously, neurons form circuits, and these circuits generate complex behaviors and rhythms while incorporating feedback from the outside world.  But how does this happen?  How do neural networks *do* things?  The goal of this simulation is to help you develop an intuitive sense of the answer to this question.  Thus, this simulator does not delve into the many complexities of real neurons.  Nor, on the other hand, does it simulate many thousands of neurons in the way deep learning neural networks are used to process images and other complex stimuli.  Instead, this simulation focuses on the capabilities of very small sets of neurons and emphasizes a cartoonish interface that makes exploration accessible to students of nearly any age.
 
 ## How does it work?
-Download cartoon_network.jar to a Java-enabled computer of your choice ([Download the file from here](https://github.com/rcalinjageman/cartoon_network/blob/master/cartoon_network.jar) ).  Launch the jar file (usually just a double-click) and the simulation opens.
+Download cartoon_network.jar to a Java-enabled computer of your choice.
+
+### For PC:
+[Download the file from here](https://github.com/rcalinjageman/cartoon_network/blob/master/cartoon_network.jar).  Launch the jar file (usually just a double-click) and the simulation opens.
+
+### For OsX (Mac):
+([Download this zip file](https://github.com/rcalinjageman/cartoon_network/raw/master/cartoon_network_mac.zip).  Then unzip the file.  In the unzipped files find cartoon_network.jar.  Right click and choose Open (launching this way first will usually allow the file to run; otherwise check your security settings).  
 
 To start, type 'a' to enter add mode.  Then click around the screen to add neurons.  Next, type 'x' to enter excite mode.  Clicking a neuron will now excite it, potentially to threshold when it will fire an action potential and release neuro-transmitter.  Next--explore!  Find out how to rotate, stretch, shrink, and move neurons, how to change their transmitters, and how to arrange them into interesting circuits.  If you have a Finch robot, plug it in and type 'c' to connect it--this enables you to connect inputs and outputs of the Finch to the neurons in your simulation.
 
