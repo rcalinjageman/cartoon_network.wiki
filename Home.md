@@ -7,8 +7,9 @@ Download cartoon_network.jar to a Java-enabled computer of your choice.
 [Download the file from here](https://github.com/rcalinjageman/cartoon_network/blob/master/cartoon_network.jar).  Launch the jar file (usually just a double-click) and the simulation opens.
 
 ### For OsX (Mac):
-([Download this zip file](https://github.com/rcalinjageman/cartoon_network/raw/master/cartoon_network_mac.zip).  Then unzip the file.  In the unzipped files find cartoon_network.jar.  Right click and choose Open (launching this way first will usually allow the file to run; otherwise check your security settings).  
+[Download this zip file](https://github.com/rcalinjageman/cartoon_network/raw/master/cartoon_network_mac.zip).  Then unzip the file.  In the unzipped files find cartoon_network.jar.  Right click and choose Open (launching this way first will usually allow the file to run; otherwise check your security settings).  
 
+### First commands
 To start, type 'a' to enter add mode.  Then click around the screen to add neurons.  Next, type 'x' to enter excite mode.  Clicking a neuron will now excite it, potentially to threshold when it will fire an action potential and release neuro-transmitter.  Next--explore!  Find out how to rotate, stretch, shrink, and move neurons, how to change their transmitters, and how to arrange them into interesting circuits.  If you have a Finch robot, plug it in and type 'c' to connect it--this enables you to connect inputs and outputs of the Finch to the neurons in your simulation.
 
 ## Some challenges:
